@@ -4,14 +4,5 @@
   "release-type": "python",
   "include-v-in-tag": false,
   "changelog-path": "CHANGES.md",
-  "changelog-sections": [
-    {"type": "feat", "section": "Features"},
-    {"type": "fix", "section": "Bug Fixes"},
-    {"type": "perf", "section": "Performance Improvements"},
-    {"type": "deps", "section": "Dependencies"},
-    {"type": "revert", "section": "Reverts"},
-    {"type": "docs", "section": "Documentation"},
-    {"type": "chore", "section": "Maintenance"}
-  ],
-  "packages": {".": {}}
+  "packages": { ".": {} }
 }
